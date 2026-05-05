@@ -6,7 +6,7 @@
     "type": "git",
     "url": "https://github.com/crossplane-contrib/typescript-models.git"
   },
-  "homepage": "https://github.com/crossplane-contrib/typescript-models/tree/master/models/crossplane/crossplane",
+  "homepage": "https://github.com/crossplane-contrib/typescript-models/tree/main/models/crossplane/crossplane",
   "author": "Crossplane Maintainers <info@crossplane.io>",
   "license": "Apache-2.0",
   "main": "index.js",

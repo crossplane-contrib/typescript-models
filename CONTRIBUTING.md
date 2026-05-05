@@ -123,7 +123,7 @@ The `input` field of `crd-generate` contains a list of URLs or local CRD files.
     "type": "git",
     "url": "https://github.com/crossplane-contrib/typescript-models.git"
   },
-  "homepage": "https://github.com/crossplane-contrib/typescript-models/tree/master/models/crossplane-contrib/provider-upjet-azuread",
+  "homepage": "https://github.com/crossplane-contrib/typescript-models/tree/main/models/crossplane-contrib/provider-upjet-azuread",
   "author": "Crossplane Maintainers <info@crossplane.io>",
   "license": "Apache-2.0",
   "main": "index.js",

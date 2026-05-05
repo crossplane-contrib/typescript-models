@@ -63,7 +63,7 @@ const rootDir = join(__dirname, "..");
       type: "git",
       url: "https://github.com/crossplane-contrib/typescript-models.git"
     },
-    homepage: `https://github.com/crossplane-contrib/typescript-models/tree/master/models/${args.organization}/${args.name}`,
+    homepage: `https://github.com/crossplane-contrib/typescript-models/tree/main/models/${args.organization}/${args.name}`,
     author: args.author,
     license: "Apache-2.0",
     main: "index.js",
