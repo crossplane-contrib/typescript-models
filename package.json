@@ -5,9 +5,9 @@
   "description": "Crossplane models",
   "repository": {
     "type": "git",
-    "url": "https://github.com/upbound/typescript-models-ts.git"
+    "url": "https://github.com/crossplane-contrib/typescript-models-ts.git"
   },
-  "homepage": "https://github.com/upbound/typescript-models-ts.git",
+  "homepage": "https://github.com/crossplane-contrib/typescript-models-ts.git",
   "author": "Crossplane Maintainers <info@crossplane.io>",
   "license": "MIT",
   "keywords": [

@@ -4,9 +4,9 @@
   "description": "Helm Provider for Crossplane",
   "repository": {
     "type": "git",
-    "url": "https://github.com/upbound/typescript-models.git"
+    "url": "https://github.com/crossplane-contrib/typescript-models.git"
   },
-  "homepage": "https://github.com/upbound/typescript-models/tree/master/models/crossplane-contrib/provider-helm",
+  "homepage": "https://github.com/crossplane-contrib/typescript-models/tree/master/models/crossplane-contrib/provider-helm",
   "author": "Crossplane Maintainers <info@crossplane.io>",
   "license": "Apache-2.0",
   "main": "index.js",

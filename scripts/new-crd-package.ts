@@ -61,9 +61,9 @@ const rootDir = join(__dirname, "..");
     description: args.description,
     repository: {
       type: "git",
-      url: "https://github.com/upbound/typescript-models.git"
+      url: "https://github.com/crossplane-contrib/typescript-models.git"
     },
-    homepage: `https://github.com/upbound/typescript-models/tree/master/models/${args.organization}/${args.name}`,
+    homepage: `https://github.com/crossplane-contrib/typescript-models/tree/master/models/${args.organization}/${args.name}`,
     author: args.author,
     license: "Apache-2.0",
     main: "index.js",
